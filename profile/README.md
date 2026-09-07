@@ -18,7 +18,9 @@
 
 VitaCrypt builds a unified health profile from environmental data, genetics, wearables, labs and self-reports, and answers questions against it.
 
-Data is encrypted at rest under per-user keys. Stronger guarantees — self-hosted inference, and further out FHE — are on the roadmap, not in the product today. The trust layer, not the headline.
+Data is encrypted at rest under per-user keys. The master key is still server-side, so the platform is not blind today, and we do not claim otherwise.
+
+A standalone blind-compute proof already runs on Zama Concrete ML: the client holds the secret key, the server computes on ciphertext alone, and the decrypted result matches the plaintext one. It is a proof of concept, not the live endpoint. Production blind compute is on the roadmap — the trust layer, not the headline.
 
 ## Why it's different
 
@@ -43,4 +45,4 @@ Findings carry real PMIDs and a confidence indicator. Anything preliminary is la
 
 ## Status
 
-**MVP.** First cohort of design partners in Q4 2026. Self-hosted inference, FHE and community governance are on the roadmap. Follow along or join the waitlist at [vitacrypt.xyz](https://vitacrypt.xyz).
+**MVP**, invite-gated private beta, evidence-first. First cohort of design partners in Q4 2026. Self-hosted inference, production blind compute and community governance are on the roadmap. Follow along or join the waitlist at [vitacrypt.xyz](https://vitacrypt.xyz).
