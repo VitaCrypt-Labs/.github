@@ -1,8 +1,9 @@
 <h1 align="center">VitaCrypt</h1>
 
 <p align="center">
-  <b>Personal Health Intelligence with Blind Computing.</b><br/>
-  Your health data stays encrypted, even during computation. Even we can't see it.
+  <b>Personal Health Intelligence, private by design.</b><br/>
+  Your health data is encrypted at rest under your own keys, and the product is
+  independent of any single AI vendor.
 </p>
 
 <p align="center">
@@ -15,22 +16,22 @@
 
 ## What we're building
 
-VitaCrypt is the only consumer app that builds your unified health profile by securely integrating real-time environmental data, genetics, wearables, and lifestyle, powered by **Fully Homomorphic Encryption (FHE)** and **Blind Computing**.
+VitaCrypt builds a unified health profile from environmental data, genetics, wearables, labs and self-reports, and answers questions against it.
 
-Personalization happens on ciphertext. Your raw biological data never leaves encrypted form, and no human, including us, ever sees it.
+Data is encrypted at rest under per-user keys. Stronger guarantees — self-hosted inference, and further out FHE — are on the roadmap, not in the product today. The trust layer, not the headline.
 
 ## Why it's different
 
 | | Traditional health apps | VitaCrypt |
 |---|---|---|
-| **Encryption** | At rest only | FHE + Blind Computing |
+| **Encryption** | At rest, vendor-held keys | At rest, per-user keys |
 | **Personalization** | Generic segments | Unified profile, hyper-personalized |
 | **Data ownership** | Company owned | User controlled |
 | **Intelligence** | Siloed analysis | Real-time bio-environmental |
 
-## Why FHE
+## Evidence, not vibes
 
-Fully Homomorphic Encryption lets us compute on encrypted data without ever decrypting it. We run AI analysis and cross-reference 30M+ peer-reviewed studies (PubMed, Cochrane, Scopus) to generate personalized recommendations, while your data stays sealed end to end.
+Findings carry real PMIDs and a confidence indicator. Anything preliminary is labelled as such, and anything clinical goes to a doctor. No fabricated citations.
 
 ## Repositories
 
@@ -42,4 +43,4 @@ Fully Homomorphic Encryption lets us compute on encrypted data without ever decr
 
 ## Status
 
-Building the MVP. FHE integration and community governance on the roadmap. Follow along or join the waitlist at [vitacrypt.xyz](https://vitacrypt.xyz).
+**MVP.** First cohort of design partners in Q4 2026. Self-hosted inference, FHE and community governance are on the roadmap. Follow along or join the waitlist at [vitacrypt.xyz](https://vitacrypt.xyz).
